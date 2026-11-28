@@ -61,11 +61,11 @@
       <sub>240160221029</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/YosepAipura48">
-        <img src="https://avatars.githubusercontent.com/u/273491522?v=4&s=200" width="100px;" alt="YosepAipura48"/><br>
-        <sub><b>yosep adipura h - 240160221048</b></sub>
+      <a href="https://github.com/240160221001-bash">
+        <img src="https://avatars.githubusercontent.com/u/284205155?v=4&s=200" width="100px;" alt="240160221001-bash"/><br>
+        <sub><b>240160221001-bash</b></sub>
       </a><br>
-      <sub>240160221048</sub>
+      <sub>240160221001</sub>
     </td>
     <td align="center">
       <a href="https://github.com/240160221013-byte">
@@ -77,18 +77,11 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="https://github.com/240160221001-bash">
-        <img src="https://avatars.githubusercontent.com/u/284205155?v=4&s=200" width="100px;" alt="240160221001-bash"/><br>
-        <sub><b>240160221001-bash</b></sub>
+      <a href="https://github.com/YosepAipura48">
+        <img src="https://avatars.githubusercontent.com/u/273491522?v=4&s=200" width="100px;" alt="YosepAipura48"/><br>
+        <sub><b>yosep adipura h - 240160221048</b></sub>
       </a><br>
-      <sub>240160221001</sub>
-    </td>
-    <td align="center">
-      <a href="https://github.com/240160221032NurOctavianiTW">
-        <img src="https://avatars.githubusercontent.com/u/273487332?v=4&s=200" width="100px;" alt="240160221032NurOctavianiTW"/><br>
-        <sub><b>NurOctavianiTW</b></sub>
-      </a><br>
-      <sub>240160221032</sub>
+      <sub>240160221048</sub>
     </td>
     <td align="center">
       <a href="https://github.com/yysBotX">
@@ -97,8 +90,22 @@
       </a><br>
       <sub>Bot/Maintainer</sub>
     </td>
+    <td align="center">
+      <a href="https://github.com/240160221032NurOctavianiTW">
+        <img src="https://avatars.githubusercontent.com/u/273487332?v=4&s=200" width="100px;" alt="240160221032NurOctavianiTW"/><br>
+        <sub><b>NurOctavianiTW</b></sub>
+      </a><br>
+      <sub>240160221032</sub>
+    </td>
   </tr>
   <tr>
+    <td align="center">
+      <a href="https://github.com/240160221006">
+        <img src="https://avatars.githubusercontent.com/u/267588728?v=4&s=200" width="100px;" alt="240160221006"/><br>
+        <sub><b>Dadika Yudiana - 240160221006</b></sub>
+      </a><br>
+      <sub>240160221006</sub>
+    </td>
     <td align="center">
       <a href="https://github.com/240160221030-NadyaZahraAulia">
         <img src="https://avatars.githubusercontent.com/u/267926842?v=4&s=200" width="100px;" alt="240160221030-NadyaZahraAulia"/><br>
@@ -113,6 +120,8 @@
       </a><br>
       <sub>240160221050</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/240160221026-commit">
         <img src="https://avatars.githubusercontent.com/u/266216367?v=4&s=200" width="100px;" alt="240160221026-commit"/><br>
@@ -120,8 +129,6 @@
       </a><br>
       <sub>240160221026</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/240160221036">
         <img src="https://avatars.githubusercontent.com/u/330424342?v=4&s=200" width="100px;" alt="240160221036"/><br>
@@ -130,11 +137,27 @@
       <sub>240160221036</sub>
     </td>
     <td align="center">
+      <a href="https://github.com/240160221047-winda">
+        <img src="https://avatars.githubusercontent.com/u/273496560?v=4&s=200" width="100px;" alt="240160221047-winda"/><br>
+        <sub><b>Winda Nurhidayah</b></sub>
+      </a><br>
+      <sub>240160221047</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
       <a href="https://github.com/alyameysha13">
         <img src="https://avatars.githubusercontent.com/u/273493136?v=4&s=200" width="100px;" alt="alyameysha13"/><br>
         <sub><b>alyameysha13</b></sub>
       </a><br>
       <sub>240160221003</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/240160221011-FaatinAshri">
+        <img src="https://avatars.githubusercontent.com/u/273489076?v=4&s=200" width="100px;" alt="240160221011-FaatinAshri"/><br>
+        <sub><b>240160221011-FaatinAshri</b></sub>
+      </a><br>
+      <sub>240160221011</sub>
     </td>
     <td align="center">
       <a href="https://github.com/240160221038-ResaKhoerunnisa">
@@ -146,28 +169,12 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="https://github.com/240160221047-winda">
-        <img src="https://avatars.githubusercontent.com/u/273496560?v=4&s=200" width="100px;" alt="240160221047-winda"/><br>
-        <sub><b>Winda Nurhidayah</b></sub>
-      </a><br>
-      <sub>240160221047</sub>
-    </td>
-    <td align="center">
-      <a href="https://github.com/240160221011-FaatinAshri">
-        <img src="https://avatars.githubusercontent.com/u/273489076?v=4&s=200" width="100px;" alt="240160221011-FaatinAshri"/><br>
-        <sub><b>240160221011-FaatinAshri</b></sub>
-      </a><br>
-      <sub>240160221011</sub>
-    </td>
-    <td align="center">
       <a href="https://github.com/sarahazkiya19">
         <img src="https://avatars.githubusercontent.com/u/273493544?v=4&s=200" width="100px;" alt="sarahazkiya19"/><br>
         <sub><b>sarahazkiya19</b></sub>
       </a><br>
       <sub>240160221057</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/240160221041-Rissa">
         <img src="https://avatars.githubusercontent.com/u/273492323?v=4&s=200" width="100px;" alt="240160221041-Rissa"/><br>
@@ -182,15 +189,15 @@
       </a><br>
       <sub>240160221048</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/deLLa">
         <img src="https://avatars.githubusercontent.com/u/1296378?v=4&s=200" width="100px;" alt="deLLa"/><br>
         <sub><b>deLLa</b></sub>
       </a><br>
-      <sub>240160221030</sub>
+      <sub>240160221006</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/faishal">
         <img src="https://avatars.githubusercontent.com/u/1633818?v=4&s=200" width="100px;" alt="faishal"/><br>
@@ -205,6 +212,8 @@
       </a><br>
       <sub>240160221014</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/kifu">
         <img src="https://avatars.githubusercontent.com/u/136690241?v=4&s=200" width="100px;" alt="kifu"/><br>
